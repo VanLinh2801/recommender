@@ -1,0 +1,4 @@
+@echo off
+echo Starting Streamlit App...
+streamlit run streamlit_app.py
+

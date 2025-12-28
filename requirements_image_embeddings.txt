@@ -1,0 +1,21 @@
+# Requirements cho image embeddings
+# Sử dụng CLIP model để embed ảnh bìa sách
+
+# Option 1: Transformers (recommended - dễ sử dụng hơn)
+transformers>=4.30.0
+torch>=2.0.0
+torchvision>=0.15.0
+pillow>=9.5.0
+requests>=2.28.0
+
+# Option 2: open_clip (alternative - có thể tốt hơn cho một số use cases)
+# open-clip-torch>=2.20.0
+# timm>=0.9.0
+
+# Common dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+tqdm>=4.65.0
+qdrant-client>=1.6.0
+
